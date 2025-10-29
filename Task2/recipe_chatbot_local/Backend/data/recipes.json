@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Egg Curry",
+    "ingredients": ["egg", "onion", "tomato", "spices"],
+    "instructions": "Boil eggs, sauté onions and tomatoes, add spices, mix and cook."
+  },
+  {
+    "name": "Omelette",
+    "ingredients": ["egg", "onion", "salt"],
+    "instructions": "Beat eggs with onion and salt, cook on pan until golden."
+  },
+  {
+    "name": "Fried Rice",
+    "ingredients": ["rice", "egg", "onion", "carrot"],
+    "instructions": "Fry vegetables and egg, add rice and soy sauce, stir well."
+  },
+  {
+    "name": "Tomato Soup",
+    "ingredients": ["tomato", "onion", "garlic", "butter"],
+    "instructions": "Boil tomatoes, blend with onion and garlic, simmer with butter."
+  },
+  {
+    "name": "Vegetable Pulao",
+    "ingredients": ["rice", "carrot", "beans", "onion", "spices"],
+    "instructions": "Fry vegetables and spices, add rice and water, cook until done."
+  },
+  {
+    "name": "Chicken Curry",
+    "ingredients": ["chicken", "onion", "tomato", "ginger", "garlic", "spices"],
+    "instructions": "Cook onions, add chicken, tomato, and spices. Simmer until tender."
+  },
+  {
+    "name": "Paneer Butter Masala",
+    "ingredients": ["paneer", "tomato", "cream", "butter", "spices"],
+    "instructions": "Blend tomatoes with spices, add butter, cream, and paneer cubes."
+  },
+  {
+    "name": "Masala Dosa",
+    "ingredients": ["rice", "urad dal", "potato", "onion", "spices"],
+    "instructions": "Prepare batter, make dosa, fill with spiced mashed potatoes."
+  },
+  {
+    "name": "Pasta Alfredo",
+    "ingredients": ["pasta", "cream", "garlic", "butter", "cheese"],
+    "instructions": "Cook pasta, mix with creamy garlic-butter sauce and cheese."
+  },
+  {
+    "name": "Maggie Noodles",
+    "ingredients": ["noodles", "water", "spices", "vegetables"],
+    "instructions": "Boil noodles, add spice mix and chopped vegetables."
+  },
+  {
+    "name": "Grilled Sandwich",
+    "ingredients": ["bread", "cheese", "tomato", "onion", "butter"],
+    "instructions": "Layer vegetables and cheese between bread slices and grill."
+  },
+  {
+    "name": "Aloo Paratha",
+    "ingredients": ["wheat flour", "potato", "onion", "spices", "ghee"],
+    "instructions": "Stuff spiced potato mash into dough, roll and cook with ghee."
+  },
+  {
+    "name": "Poha",
+    "ingredients": ["flattened rice", "onion", "mustard seeds", "turmeric", "lemon"],
+    "instructions": "Sauté onions and mustard seeds, mix with soaked poha and lemon juice."
+  },
+  {
+    "name": "Upma",
+    "ingredients": ["rava", "onion", "carrot", "mustard seeds", "spices"],
+    "instructions": "Roast rava, cook with sautéed vegetables and spices."
+  },
+  {
+    "name": "Chole Masala",
+    "ingredients": ["chickpeas", "onion", "tomato", "spices"],
+    "instructions": "Boil chickpeas, cook with onion-tomato gravy and masala."
+  },
+  {
+    "name": "Palak Paneer",
+    "ingredients": ["paneer", "spinach", "garlic", "onion", "spices"],
+    "instructions": "Blend spinach and cook with spices, add paneer cubes."
+  },
+  {
+    "name": "Pancakes",
+    "ingredients": ["flour", "milk", "egg", "sugar", "butter"],
+    "instructions": "Mix batter, pour on hot pan, flip when golden, serve with syrup."
+  },
+  {
+    "name": "Fruit Salad",
+    "ingredients": ["apple", "banana", "orange", "grapes", "honey"],
+    "instructions": "Chop fruits, drizzle honey, and mix well."
+  },
+  {
+    "name": "Lemon Rice",
+    "ingredients": ["rice", "lemon", "mustard seeds", "curry leaves", "peanuts"],
+    "instructions": "Mix cooked rice with lemon juice, temper with mustard seeds and peanuts."
+  },
+  {
+    "name": "Curd Rice",
+    "ingredients": ["rice", "curd", "mustard seeds", "curry leaves", "salt"],
+    "instructions": "Mix cooked rice with curd and temper with mustard seeds."
+  }
+]

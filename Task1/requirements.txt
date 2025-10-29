@@ -1,0 +1,5 @@
+streamlit
+rapidfuzz
+sentence-transformers
+torch
+transformers
